@@ -1,7 +1,7 @@
 [project]
-name = "dns-test"
+name = "scapy-dns-playground"
 version = "0.1.0"
-description = "Add your description here"
+description = "A playground for crafting and sending DNS ANY queries with Scapy."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
